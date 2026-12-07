@@ -21,7 +21,6 @@ case `uname -s` in
     export PATH="$HOME/.local/bin:$PATH"
     export PATH="$PATH:$HOMEBREW_PREFIX/anaconda3/bin"
     export HOMEBREW_NO_AUTO_UPDATE=1
-    export TERM=screen-256color
     export GPG_TTY=$(tty)
     export ANDROID_NDK=$HOME/android-ndk/android-ndk-r10e
     export ANDROID_SDK=$HOME/android-sdk-macosx
